@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20&height=220&section=header&text=Vishal%20Chouhan&fontSize=42&fontAlignY=36&desc=Aspiring%20Software%20Engineer%20%7C%20Problem%20Solver%20%7C%20Team%20Player&descAlignY=62&descSize=19" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20&height=220&section=header&text=Vishal%20Chouhan&fontSize=42&fontAlignY=36&desc=Software%20Developer%20%7C%20Systems%20&%20Data%20Enthusiast%20%7C%20Problem%20Solver&descAlignY=62&descSize=19" width="100%"/>
 
   <p align="center">
     <a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
@@ -18,33 +18,34 @@
 
 ## 👨‍💻 Executive Summary
 
-I am a software engineering enthusiast with a solid foundation in computer science core principles, algorithmic thinking, and programming fundamentals in **C, C++, and Python**. 
+I am a software engineering enthusiast with a solid foundation in core computer science principles, algorithmic problem solving, and backend fundamentals using **Python, C++, and C**. 
 
-Beyond technical execution, I bring strong interpersonal abilities—excelling in **cross-functional communication, team collaboration, task planning, and project delivery**. I focus on writing maintainable code, understanding end-user requirements, and solving real-world challenges through disciplined engineering practices.
+Beyond writing reliable code, I excel at bridging the gap between technical execution and teamwork—demonstrating strong **communication, task management, technical documentation, and cross-functional collaboration**. Whether building predictive data models or low-overhead system monitoring utilities, my focus is on clarity, clean structure, and end-user value.
 
 ---
 
 ## 🎯 What I Bring to a Team
 
-| Area | Key Competencies & Highlights |
+| Core Competency | How I Apply It in Practice |
 | :--- | :--- |
-| 🧠 **Analytical & Problem Solving** | Breaking complex technical challenges into manageable components; clean logic & algorithmic reasoning. |
-| 🤝 **Communication & Interpersonal** | Expressing ideas clearly across both technical and non-technical stakeholders; active listener and receptive to feedback. |
-| 📋 **Project & Time Management** | Deadline-conscious, prioritizing milestones, sprint task organization, and maintaining clear project documentation. |
-| 🌱 **Growth Mindset & Adaptability** | Quick learner eager to adapt to team workflows, corporate coding standards, and emerging tooling. |
+| 🧠 **Structured Problem Solving** | Breaking ambiguous challenges into clean, testable logic; evaluating time/space trade-offs. |
+| 🤝 **Clear Communication** | Explaining technical concepts simply to both technical teammates and non-technical stakeholders. |
+| 📋 **Project & Task Management** | Setting realistic milestones, managing project scope, and delivering clean, well-documented codebases on schedule. |
+| 🔍 **Ownership & Documentation** | Creating comprehensive READMEs, setup guides, and modular code so teams can onboard and scale quickly. |
 
 ---
 
 ## 🛠️ Core Skills & Capabilities
 
-### 💻 Core Programming & Systems
+### 💻 Programming & Foundations
 <p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Data_Structures_&_Algorithms-FF6B6B?style=for-the-badge" alt="DSA" />
 </p>
 
-### 🔧 Development & Version Control Tools
+### 🔧 Tools & Environments
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -52,10 +53,10 @@ Beyond technical execution, I bring strong interpersonal abilities—excelling i
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
 </p>
 
-### 👥 Professional, Management & Soft Skills
+### 👥 Professional, Leadership & Management Skills
 <p>
-  <img src="https://img.shields.io/badge/Team_Leadership-28A745?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Team Leadership" />
-  <img src="https://img.shields.io/badge/Cross--functional_Communication-17A2B8?style=for-the-badge&logo=slack&logoColor=white" alt="Communication" />
+  <img src="https://img.shields.io/badge/Team_Collaboration-28A745?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Team Collaboration" />
+  <img src="https://img.shields.io/badge/Cross--Functional_Communication-17A2B8?style=for-the-badge&logo=slack&logoColor=white" alt="Communication" />
   <img src="https://img.shields.io/badge/Task_&_Time_Management-6F42C1?style=for-the-badge&logo=trello&logoColor=white" alt="Time Management" />
   <img src="https://img.shields.io/badge/Technical_Documentation-FF6F00?style=for-the-badge&logo=readme&logoColor=white" alt="Documentation" />
   <img src="https://img.shields.io/badge/Agile_Mindset-E83E8C?style=for-the-badge&logo=jira&logoColor=white" alt="Agile" />
@@ -63,19 +64,29 @@ Beyond technical execution, I bring strong interpersonal abilities—excelling i
 
 ---
 
-## 📌 Featured Work & Academic Projects
+## 🚀 Highlighted Projects
 
-> *Tip: Link your repository cards and showcase the business impact and problem solved.*
+### ⚽ [Football Match Predictor](https://github.com/vishalchouhan-cell)
+*An intelligent data-driven model designed to analyze match histories, team statistics, and performance indicators to forecast match outcomes.*
 
-### 🔹 Project 1: [Project Title / Repository Name](https://github.com/vishalchouhan-cell)
-- **Problem Statement:** Brief description of what problem this project addresses.
-- **Tech Stack:** Python / C++ / Git
-- **Impact & Role:** Spearheaded logic design, maintained documentation, and ensured code quality through thorough testing.
+- **Problem & Objective:** Raw football statistics are vast and noisy. The goal was to clean historical match data and engineer meaningful features (e.g., home/away advantage, recent form, head-to-head records) to generate probabilistic match outcomes.
+- **Key Engineering:**
+  - Designed automated data ingestion and preprocessing pipelines in **Python**.
+  - Engineered predictive features and evaluated model accuracy against real-world test sets.
+  - Implemented modular, maintainable code with clean documentation for easy reproduction and parameter tuning.
+- **Skills Highlighted:** Python, Data Cleaning, Analytical Modeling, Feature Engineering, Git.
 
-### 🔹 Project 2: [Project Title / Repository Name](https://github.com/vishalchouhan-cell)
-- **Problem Statement:** Built a modular utility/program implementing efficient data processing.
-- **Tech Stack:** C / Data Structures
-- **Impact & Role:** Optimized runtime execution and handled edge cases to prevent memory leaks.
+---
+
+### 🛡️ [Sentinel Sidecar](https://github.com/vishalchouhan-cell)
+*A lightweight auxiliary sidecar utility built to run alongside primary services for health checking, telemetry collection, and traffic/system monitoring.*
+
+- **Problem & Objective:** Primary services need non-intrusive monitoring without bloating their main codebase. Sentinel Sidecar isolates monitoring, logging, and security/health verification into an independent, resource-conscious background process.
+- **Key Engineering:**
+  - Employs the **Sidecar design pattern** to decouple operational telemetry from core business logic.
+  - Designed for high reliability, minimal CPU/memory footprint, and graceful failure handling.
+  - Focused on clean Unix/Linux process management and standard system diagnostics.
+- **Skills Highlighted:** Systems Concepts, C++ / Python, Linux/Bash, Process Isolation, System Reliability.
 
 ---
 
@@ -94,21 +105,21 @@ Beyond technical execution, I bring strong interpersonal abilities—excelling i
 
 ---
 
-## 🤝 Current Goals & Work Preferences
+## 🤝 Career Goals & Looking Ahead
 
-- 💼 **Actively seeking:** Internships / Entry-level Software Engineering Roles / Associate Developer roles.
-- 🎯 **Preferred Work Environment:** Collaborative teams that value peer reviews, continuous learning, and structured mentorship.
-- 📚 **Continuous Learning:** Exploring object-oriented system design and deepening algorithms practice.
+- 💼 **Actively Seeking:** Software Engineering Internships / Junior Developer Roles.
+- 🎯 **Areas of Interest:** Systems Programming, Backend Engineering, Data Engineering, and Tooling.
+- 🤝 **Work Culture Fit:** Teams that champion clear communication, high engineering standards, constructive code reviews, and mutual mentorship.
 
 ---
 
 ## 📬 Let's Connect!
 
-I am always keen to discuss new opportunities, software ideas, or collaborative projects:
+I am always open to discussing technology, engineering opportunities, or potential collaborations:
 
 - **LinkedIn:** [linkedin.com/in/YOUR-LINKEDIN-USERNAME](https://linkedin.com/in/YOUR-LINKEDIN-USERNAME)
 - **Email:** [your-email@example.com](mailto:your-email@example.com)
-- **Location / Timezone:** Open to Remote & On-site roles
+- **GitHub:** [@vishalchouhan-cell](https://github.com/vishalchouhan-cell)
 
 <br/>
 
